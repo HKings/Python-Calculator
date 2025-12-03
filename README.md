@@ -19,6 +19,6 @@ O programa permite fazer operações básicas com vários números.
 Para terminar a introdução de números basta escrever `0`.
 
 ## Estrutura do projeto
-main.py         - Interface principal da calculadora
-operations.py   - Funções das operações matemáticas
-utils.py        - Funções de validação e leitura de números
+- main.py   --> Interface principal da calculadora
+- operations.py   --> Funções das operações matemáticas
+- utils.py   --> Funções de validação e leitura de números
